@@ -1,0 +1,41 @@
+{
+  "Projetos": [
+    {
+      "Titulo": "Sistema de Gestão",
+      "Descricao": "Desenvolvimento de um sistema para controle interno",
+      "DataInicio": "2025-06-01T00:00:00Z",
+      "Tarefas": [
+        {
+          "Descricao": "Criar layout da interface",
+          "Responsavel": "Ana Souza",
+          "DataEntrega": "2025-06-10T00:00:00Z",
+          "Coordenador": {
+            "Nome": "Carlos Mendes",
+            "Idade": 40
+          }
+        },
+        {
+          "Descricao": "Implementar backend",
+          "Responsavel": "João Lima",
+          "DataEntrega": "2025-06-20T00:00:00Z",
+          "Coordenador": {
+            "Nome": "Carlos Mendes",
+            "Idade": 40
+          }
+        }
+      ]
+    }
+  ],
+  "Coordenadores": [
+    {
+      "id": 1,
+      "Nome": "Carlos Mendes",
+      "Idade": 40
+    },
+    {
+      "id": 2,
+      "Nome": "Marina Oliveira",
+      "Idade": 35
+    }
+  ]
+}
